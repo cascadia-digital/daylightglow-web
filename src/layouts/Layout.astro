@@ -9,7 +9,10 @@ interface Props {
 
 const { title, description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const image = new URL('/icon.png', Astro.site);
+// Link-preview image, made by og/render.sh. Give it a new file name whenever it changes,
+// so sites that cached the old one fetch the new one.
+const ogImage = new URL('/og-v1.png', Astro.site);
+const ogImageAlt = "Daylight Glow: every minute of daylight. A Home Screen widget showing daylight gained or lost since yesterday and a sunset countdown. Coming soon to the App Store.";
 // Fathom site ID for daylightglow.app. Empty turns analytics off.
 const fathomSite = 'JANLVLFP';
 ---
@@ -27,8 +30,18 @@ const fathomSite = 'JANLVLFP';
         <meta property="og:url" content={canonical} />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
-        <meta property="og:image" content={image} />
-        <meta name="twitter:card" content="summary" />
+        <meta property="og:site_name" content="Daylight Glow" />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:image" content={ogImage} />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={ogImageAlt} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={title} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={ogImage} />
+        <meta name="twitter:image:alt" content={ogImageAlt} />
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <script is:inline>

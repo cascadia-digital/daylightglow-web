@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "name": "Stillread",
+      "slug": "stillread",
+      "platform": "Mac",
+      "url": "https://stillread.app",
+      "tagline": "A calm place to read Markdown on your Mac.",
+      "description": "Open a folder of notes, docs or plans and read them in a good typeface, at a comfortable width. Free to read.",
+      "icon": "https://mikelaroy.ca/images/apps/stillread.png"
+    },
+    {
+      "name": "FrameGrab",
+      "slug": "framegrab",
+      "platform": "Mac",
+      "url": "https://framegrab.app",
+      "tagline": "The best frames from your own videos, on your Mac.",
+      "description": "Drop in a video and it finds every held pose and expression, keeps the sharpest frame of each and picks the best.",
+      "icon": "https://mikelaroy.ca/images/apps/framegrab.png"
+    },
+    {
+      "name": "Stepglow",
+      "slug": "stepglow",
+      "platform": "iPhone",
+      "url": "https://stepglow.app",
+      "tagline": "Your steps, right on your Lock Screen.",
+      "description": "Today's step count on your Home Screen and Lock Screen, with streaks, badges and week and month views.",
+      "icon": "https://mikelaroy.ca/images/apps/stepglow.png"
+    },
+    {
+      "name": "Daylight Glow",
+      "slug": "daylight-glow",
+      "platform": "iPhone",
+      "url": "https://daylightglow.app",
+      "tagline": "How much daylight you gained or lost since yesterday.",
+      "description": "How much daylight you gained or lost since yesterday, and a countdown to sunset, right on your Home Screen.",
+      "icon": "https://mikelaroy.ca/images/apps/daylight-glow.png"
+    }
+  ]
+}

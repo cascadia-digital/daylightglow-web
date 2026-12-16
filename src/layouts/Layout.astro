@@ -12,8 +12,8 @@ const { title, description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Link-preview image, made by og/render.sh. Give it a new file name whenever it changes,
 // so sites that cached the old one fetch the new one.
-const ogImage = new URL('/og-v1.png', Astro.site);
-const ogImageAlt = "Daylight Glow: every minute of daylight. A Home Screen widget showing daylight gained or lost since yesterday and a sunset countdown. Coming soon to the App Store.";
+const ogImage = new URL('/og-v2.png', Astro.site);
+const ogImageAlt = "Daylight Glow: every minute of daylight. A Home Screen widget showing daylight gained or lost since yesterday and a sunset countdown. Available now on the App Store.";
 // Fathom site ID for daylightglow.app. Empty turns analytics off.
 const fathomSite = 'JANLVLFP';
 ---

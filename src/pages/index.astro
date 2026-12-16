@@ -69,7 +69,7 @@ const sibling = (await allApps()).find((app) => app.slug === 'stepglow');
         <div>
             <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-[0.14em] uppercase ring-1 ring-white/20 backdrop-blur">
                 <span class="size-1.5 rounded-full bg-accent"></span>
-                Coming soon to the App Store
+                Available now on the App Store
             </p>
             <h1 class="mt-7 text-5xl font-semibold tracking-[-0.04em] text-balance sm:text-7xl">
                 Every minute of&nbsp;daylight.
@@ -80,6 +80,12 @@ const sibling = (await allApps()).find((app) => app.slug === 'stepglow');
             <p class="mt-4 max-w-xl text-sm font-medium text-white/65">
                 Free to download, with the small widget included. An optional one-time Plus upgrade adds every widget size, golden hour, the solstice countdown, more places and every theme.
             </p>
+            <a
+                href="https://apps.apple.com/app/daylight-glow/id6825045249"
+                class="mt-8 inline-flex items-center rounded-xl ring-1 ring-white/20 transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            >
+                <img src="/app-store-badge.svg" alt="Download on the App Store" class="h-[52px] w-auto" width="156" height="52" />
+            </a>
             <dl class="mt-10 flex flex-wrap gap-x-10 gap-y-4 text-sm text-white/70">
                 <div><dt class="sr-only">Accounts</dt><dd><span class="block text-2xl font-semibold tracking-tight text-white">No</span>sign-up needed</dd></div>
                 <div><dt class="sr-only">Widgets</dt><dd><span class="block text-2xl font-semibold tracking-tight text-white">6</span>widget styles</dd></div>
